@@ -78,7 +78,7 @@ If this policy changes in a meaningful way, we will update the date at the top o
 If you have questions about this privacy policy, please contact:
 
 **Kristina Janik**
-[your email here]
+[kristinajanik@outlook.com] 
 
 ---
 
